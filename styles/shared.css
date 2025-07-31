@@ -53,3 +53,31 @@ ul a:hover {
     color: black;
     background-color: #FDFF30;
 }
+
+footer {
+    background: linear-gradient(180deg,#36454F,#28282B);
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+}
+
+footer li {
+    width: 80px;
+    height: 80px;
+    margin: 25px 50px;
+}
+
+footer a {
+    padding: 0;
+}
+
+footer a:hover {
+    background-color: transparent;
+}
+
+footer img {
+    width: 100%;
+    height: 100%;
+}
