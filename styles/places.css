@@ -7,8 +7,10 @@ header {
 }
 
 main ul {
-    width: 800px;
+    width: 1500px;
     margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
 }
 
 main li {
@@ -16,6 +18,7 @@ main li {
     background-color: white;
     border-radius: 15px;
     overflow: hidden;
+    width: 500px;
 }
 
 main li img {
